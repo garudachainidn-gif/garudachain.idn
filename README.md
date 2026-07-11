@@ -1,4 +1,4 @@
-# Garuda Chain — Registry Publik
+# Garuda Chain . Registry Publik
 
 Repositori resmi metadata jaringan **Garuda Chain Mainnet** untuk pendaftaran di [ChainList](https://chainlist.org/) dan [chainid.network](https://chainid.network/).
 
